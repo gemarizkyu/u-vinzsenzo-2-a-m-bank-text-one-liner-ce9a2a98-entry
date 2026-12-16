@@ -15,6 +15,7 @@ LINE = (
 
 
 def main() -> None:
+    # Gate self-check: one line, 1-179 characters, not only whitespace.
     assert 1 <= len(LINE) <= 179 and LINE.strip() and "\n" not in LINE
     try:
         os.makedirs("/output", exist_ok=True)
